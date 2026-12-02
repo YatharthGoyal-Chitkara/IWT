@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <header>
+        <h1 align="center">College Student Registration</h1>
+        <p align="center">Fill in the form below to register for admission.</p>
+        <hr>
+    </header>
+
+    <main align="center">
+        <form>
+
+            <section>
+                <h2>Personal Information</h2>
+                <hr>
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>    
+
+                <label for="password">Create Password:</label><br>
+                <input type="password" id="password" name="password"
+                       placeholder="Enter password" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <p>Gender:</p>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+                <br><br>
+            </section>
+
+            <hr>
+            <section>
+                <h2>Academic Information</h2>
+                <hr>
+
+                <label for="course">Select Course:</label><br>
+                <select id="course" name="course" required>
+                    <option value="">-- Select a Course --</option>
+                    <option value="CSE">Computer Science Engineering</option>
+                    <option value="ECE">Electronics and Communication</option>
+                    <option value="ME">Mechanical Engineering</option>
+                    <option value="CE">Civil Engineering</option>
+                </select>
+                <br><br>
+
+                <label for="qualification">Previous Qualification:</label><br>
+                <select id="qualification" name="qualification" required>
+                    <option value="">-- Select Qualification --</option>
+                    <option value="12th">Class 12</option>
+                    <option value="Diploma">Diploma</option>
+                    <option value="Other">Other</option>
+                </select>
+                <br><br>
+
+                <p>Preferred Activities:</p>
+                <input type="checkbox" id="sports" name="activities"
+                       value="Sports">
+                <label for="sports">Sports</label>
+
+                <input type="checkbox" id="coding" name="activities"
+                       value="Coding">
+                <label for="coding">Coding Club</label>
+
+                <input type="checkbox" id="cultural" name="activities"
+                       value="Cultural">
+                <label for="cultural">Cultural Events</label>
+                <br><br>
+            </section>
+
+            <hr>
+            <section>
+                <h2>Contact Information</h2>
+                <hr>
+
+                <label for="phone">Mobile Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter mobile number" required>
+                <br><br>
+
+                <label for="address">Residential Address:</label><br>
+                <textarea id="address" name="address" rows="4" cols="40"
+                          placeholder="Enter your full address"></textarea>
+                <br><br>
+            </section>
+
+            <section>
+                <input type="checkbox" id="declaration"
+                       name="declaration" required>
+                <label for="declaration">
+                    I confirm that the information provided is correct.
+                </label>
+                <br><br>
+
+                <button type="submit">Register</button>
+                <button type="reset">Reset Form</button>
+            </section>
+
+        </form>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>2026 College Student Registration Portal</p>
+    </footer>
+
+</body>
+</html>
