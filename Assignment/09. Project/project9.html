@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+    <link rel="stylesheet" href="project9.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="vv">College Student Portal</h1>
+        <p>Your gateway to academics and campus updates</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#profile">My Profile</a>
+        <a href="#academics">Academics</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#notices">Notices</a>
+        <a href="#services">Services</a>
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main>
+
+        <section id="home" class="welcome">
+            <h2>Welcome Back, Student!</h2>
+            <p>
+                Welcome to your college portal. Manage your academic
+                information, check your attendance, view class schedules,
+                and stay updated with the latest campus activities.
+            </p>
+        </section>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+
+            <div class="profile">
+                <div>
+                    <h3>Personal Information</h3>
+                    <p><strong>Name:</strong> Rahul Sharma</p>
+                    <p><strong>Student ID:</strong>2610990000</p>
+                    <p><strong>Email:</strong> rahul@gmail.com</p>
+                </div>
+
+                <div>
+                    <h3>Academic Information</h3>
+                    <p><strong>Course:</strong> B.Tech Computer Science</p>
+                    <p><strong>Semester:</strong> First Semester</p>
+                    <p><strong>Class:</strong> CSE G20</p>
+                    <p><strong>Academic Year:</strong> 2026–2030</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="academics">
+            <h2>My Academics</h2>
+            <p>Subjects and credits for the current semester.</p>
+
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Credits</th>
+                </tr>
+                <tr>
+                    <td>SPC</td>
+                    <td>4</td>
+
+                </tr>
+                <tr>
+                    <td>Introduction Web Technology</td>
+                    <td>4</td>
+
+                </tr>
+                <tr>
+                    <td>LAC</td>
+                    <td>4</td>
+
+                </tr>
+                <tr>
+                    <td>FCS</td>
+                    <td>4</td>
+
+                </tr>
+                <tr>
+                    <td>Rudiments of AI</td>
+                    <td>2</td>
+
+                </tr>
+            </table>
+        </section>
+
+        <section id="notices">
+            <h2>College Notices</h2>
+
+            <div class="notice">
+                <h3>Internal Assessment Examination</h3>
+                <p>
+                    Students should revise their syllabus and check
+                    examination announcements regularly.
+                </p>
+                <span>Category: Examination</span>
+            </div>
+
+            <div class="notice">
+                <h3>Annual College Fest</h3>
+                <p>
+                    Participate in cultural events, technical competitions,
+                    music and dance activities.
+                </p>
+                <span>Category: Events</span>
+            </div>
+
+            <div class="notice">
+                <h3>Library Registration</h3>
+                <p>
+                    Contact the library department for membership
+                    and access to academic resources.
+                </p>
+                <span>Category: Library</span>
+            </div>
+
+            <div class="notice">
+                <h3>Assignment Submission</h3>
+                <p>
+                    Submit pending assignments according to the deadlines
+                    provided by your subject faculty.
+                </p>
+                <span>Category: Academics</span>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>Student Services</h2>
+
+            <div class="services">
+                <div class="service">
+                    <h3>Library Services</h3>
+                    <p>
+                        Access books, journals, reference materials
+                        and other learning resources.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>Examination Cell</h3>
+                    <p>
+                        Find examination information, assessment notices
+                        and academic guidelines.
+                    </p>
+                </div>
+
+                <div class="service">
+                    <h3>Technical Support</h3>
+                    <p>
+                        Get help with portal access, technical issues
+                        and student account queries.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="feedback">
+            <h2>Feedback and Support</h2>
+            <p>Share your questions, concerns or suggestions.</p>
+
+            <form onsubmit="alert('Thank you! Your feedback has been submitted.'); return false;">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email address" required>
+
+                <label for="subject">Feedback Category</label>
+                <select id="subject" required>
+                    <option value="">Select a category</option>
+                    <option>Academic Query</option>
+                    <option>Attendance Issue</option>
+                    <option>Library Services</option>
+                    <option>Technical Support</option>
+                    <option>General Suggestion</option>
+                </select>
+
+                <label for="message">Your Message</label>
+                <textarea id="message"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset" class="reset">Reset Form</button>
+
+            </form>
+
+            <p class="message">
+                Please provide accurate details when submitting your feedback.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+            <a href="#home">Home</a> |
+            <a href="#academics">Academics</a> |
+            <a href="#feedback">Contact Us</a>
+        </p>
+        <p>2026 College Student Portal</p>
+    </footer>
+
+</body>
+</html>
